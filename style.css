@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #14242b;
+    color: #d8e1ff;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+div#output {
+    background: #1b323b;
+    border-radius: 8px;
+    border: 1px solid #f67d58;
+    padding: 6px;
+}
+button#generate {
+    background: #f67d58;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
